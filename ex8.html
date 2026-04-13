@@ -1,0 +1,158 @@
+<html>
+    <head>
+        <h1 align="center"><i>Таблицы</i></h1>
+    </head>
+    <body style="background-color: khaki; color: rgb(232, 81, 27);">
+
+        <h3>Простая таблица</h3>
+        <table border="2px">
+            <caption>Заголовок таблицы</caption>
+            <thead>
+                <tr style="background-color: yellow;">
+                    <th>Заголовок 1</th>
+                    <th>Заголовок 2</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ячейка 1</td>
+                    <td>Ячейка 2</td>
+                </tr>
+                <tr>
+                    <td>Ячейка 3</td>
+                    <td>Ячейка 4</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr width="75%" color="blue" align="left">
+
+        <h3>В таблице очень много заголовков</h3>
+        <table border="2px">
+            <caption>Заголовок таблицы</caption>
+            <thead>
+                <tr style="background-color: yellow;">
+                    <th></th>
+                    <th>Заголовок 1</th>
+                    <th>Заголовок 2</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th style="background-color: yellow;">Заголовок 3</th>
+                    <td>Ячейка 1</td>
+                    <td>Ячейка 2</td>
+                </tr>
+                <tr>
+                    <th style="background-color: yellow;">Заголовок 4</th>
+                    <td>Ячейка 3</td>
+                    <td>Ячейка 4</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr width="75%" color="blue" align="left">
+
+        <h3>Форматирование ячеек-заголовков</h3>
+        <table border="2px">
+            <caption>Заголовок таблицы</caption>
+            <thead>
+                <tr style="background-color: yellow; align-content: center;">
+                    <th style="padding: 0px 48px;">Заголовок 1</th>
+                    <th style="padding: 0px 48px;">Заголовок 2</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ячейка 1</td>
+                    <td>Ячейка 2</td>
+                </tr>
+                <tr>
+                    <td>Ячейка 3</td>
+                    <td>Ячейка 4</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr width="75%" color="blue" align="left">
+
+        <h3>Объединение ячеек</h3>
+        <table border="2px">
+            <thead>
+                <tr style="background-color: yellow; align-content: center;">
+                    <th style="padding: 0px 48px;">Заголовок 1</th>
+                    <th style="padding: 0px 48px;">Заголовок 2</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="3" style="background-color: greenyellow;">Ячейка 1</td>
+                    <td>Ячейка 2</td>
+                </tr>
+                <tr>
+                    <td>Ячейка 3</td>
+                </tr>
+                <tr>
+                    <td>Ячейка 4</td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="background-color: aqua; text-align: center;">Ячейка 5</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr width="75%" color="blue" align="left">
+
+        <table border="2px">
+            <thead>
+                <tr style="background-color: yellow; align-content: center;">
+                    <th style="padding: 0px 48px;">Заголовок 1</th>
+                    <th style="padding: 0px 48px;">Заголовок 2</th>
+                    <th style="padding: 0px 48px;">Заголовок 3</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="4" colspan="2" style="background-color: greenyellow;">Ячейка 1</td>
+                    <td style="height: 21px;"></td>
+                </tr>
+                <tr>
+                    <td>Ячейка 2</td>
+                </tr>
+                <tr>
+                    <td>Ячейка 3</td>
+                </tr>
+                <tr>
+                    <td>Ячейка 4</td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="background-color: aqua; text-align: center;">Ячейка 5</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr width="75%" color="blue" align="left">
+
+        <h3>Вложенная таблица</h3>
+        <table border="2px">
+            <tbody style="background-color: yellow;">
+                <tr>
+                    <td style="padding-right: 100px;">Таблица 1</td>
+                    <td style="padding-right: 120px;">
+                        <table border="2px">
+                            <tbody style="background-color: rgb(95, 230, 65);">
+                                <tr>
+                                    <td>Таблица 2</td>
+                                    <td>Ячейка 2-2</td>
+                                </tr>
+                                <tr>
+                                    <td>Ячейка 3-2</td>
+                                    <td>Ячейка 4-2</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Ячейка 3-1</td>
+                    <td>Ячейка 4-1</td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>

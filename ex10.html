@@ -1,0 +1,79 @@
+<html>
+    <head>
+        <h1>Формы</h1>
+    </head>
+    <body>
+        <h2>Элементы диалога</h2>
+        <form action="">
+            <fieldset style="border-radius: 10px;">
+                <legend style="color: blue; text-decoration: underline;">Элементы INPUT</legend>
+                <p>
+                    <label><b>Текстовое поле</b></label>
+                </p>
+                <p>
+                    <input type="text" placeholder="Текст">
+                </p>
+                <p>
+                    <label><b>Поле для ввода пароля</b></label>
+                </p>
+                <p>
+                    <input type="password" placeholder="Введите пароль">
+                </p>
+
+                <p>
+                    <label><b>Флажки</b></label>
+                </p>
+                <p>
+                    <input type="checkbox" name="flag"> 
+                    <input type="checkbox" name="flag">
+                </p>
+
+                <p>
+                    <label><b>Переключатели</b></label>
+                </p>
+                <p>
+                    <input type="radio" name="rad"> 
+                    <input type="radio" name="rad">
+                    <input type="radio" name="rad">
+                </p>
+
+                <p>
+                    <label><b>Поле с именами файлов</b></label>
+                </p>
+                    <input type="file">
+                </p>
+
+                <p>
+                    <label><b>Кнопка подтверждения ввода</b></label>
+                </p>
+                    <input type="submit" value="Подтверждение">
+                </p>
+
+                <p>
+                    <label><b>Кнопка с изображением</b></label>
+                </p>
+                    <input type="image" src="pictures for HTML/knopka.gif" alt="Кнопка с изображением">
+                </p>
+
+                <p>
+                    <label><b>Кнопка очистки формы</b></label>
+                </p>
+                    <input type="reset" value="Очистка">
+                </p>
+            </fieldset>
+            <fieldset style="border-radius: 10px;">
+                <legend style="color: blue; text-decoration: underline;">Элемент SELECT</legend>
+                <select name="select1">
+                        <option value="1">Первый</option>
+                        <option value="2">Второй</option>
+                        <option value="3">Третий</option>
+                </select>
+            </fieldset>
+            <fieldset style="border-radius: 10px;">
+                <legend style="color: blue; text-decoration: underline;">Элемент TEXTAREA</legend>
+                <textarea style="width: 200px; height: 100px; resize: none; overflow: auto;" 
+                    placeholder="Область для ввода текста"></textarea>
+            </fieldset>
+        </form>
+    </body>
+</html>
